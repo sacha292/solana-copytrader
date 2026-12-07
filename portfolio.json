@@ -1,9 +1,9 @@
 {
   "startingCashUSD": 1000,
-  "cashUSD": 0.006205844933728335,
-  "holdingsUSD": 716.6171491127042,
-  "totalValueUSD": 716.6233549576378,
-  "updatedAt": "2026-12-06T23:37:22Z",
+  "cashUSD": 0.005585260440355502,
+  "holdingsUSD": 716.7520896140312,
+  "totalValueUSD": 716.7576748744716,
+  "updatedAt": "2026-12-07T04:34:39Z",
   "positions": {
     "3mCDpJND5YAcnGoAEmD7BLxDr58xtPWDPSdpww3Lpump": {
       "symbol": "meme",
@@ -37,8 +37,8 @@
       "symbol": "House",
       "amount": 63211.73315807105,
       "avgCostUSD": 0.0009465089549270477,
-      "lastPriceUSD": 0.0003182018504235802,
-      "valueUSD": 20.11409045937979
+      "lastPriceUSD": 0.0003203267710692077,
+      "valueUSD": 20.248410376213272
     },
     "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS": {
       "symbol": "ZEC",
@@ -648,9 +648,27 @@
       "avgCostUSD": 2.7059514015481733e-06,
       "lastPriceUSD": 2.7059514015481733e-06,
       "valueUSD": 0.0006895383259698151
+    },
+    "uSxcnt14rg7gLa1LCnwfs4i6kCaeASWmrhuWK14pump": {
+      "symbol": "BITCOINER",
+      "amount": 26.344511933268443,
+      "avgCostUSD": 2.355649992472039e-05,
+      "lastPriceUSD": 2.355649992472039e-05,
+      "valueUSD": 0.0006205844933728336
     }
   },
   "tradeLog": [
+    {
+      "timestamp": "2026-12-07T04:34:12Z",
+      "wallet": "Trader1",
+      "action": "BUY",
+      "mint": "uSxcnt14rg7gLa1LCnwfs4i6kCaeASWmrhuWK14pump",
+      "symbol": "BITCOINER",
+      "amount": 26.344511933268443,
+      "price": 2.355649992472039e-05,
+      "valueUSD": 0.0006205844933728336,
+      "signature": "5F8rVN4ebAVmMTKrHuXBWKySMxyeh86yRr6nsn2J6VHD6QdXueYLxG1UaAbp5qBhXc4YasjzZEMdmE4nwvGCc7sE"
+    },
     {
       "timestamp": "2026-11-17T19:53:03Z",
       "wallet": "Trader1",
