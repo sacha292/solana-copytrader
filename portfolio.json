@@ -1,9 +1,9 @@
 {
   "startingCashUSD": 1000,
   "cashUSD": 0.005585260440355502,
-  "holdingsUSD": 690.6347438943702,
-  "totalValueUSD": 690.6403291548106,
-  "updatedAt": "2026-12-08T04:58:27Z",
+  "holdingsUSD": 689.1455030098278,
+  "totalValueUSD": 689.1510882702682,
+  "updatedAt": "2026-12-08T16:22:34Z",
   "positions": {
     "3mCDpJND5YAcnGoAEmD7BLxDr58xtPWDPSdpww3Lpump": {
       "symbol": "meme",
@@ -30,15 +30,15 @@
       "symbol": "PUMPHOUSE",
       "amount": 21067122.624856293,
       "avgCostUSD": 5.917229524876815e-06,
-      "lastPriceUSD": 1.8396535099550694e-06,
-      "valueUSD": 38.75620608147074
+      "lastPriceUSD": 1.7756097402739929e-06,
+      "valueUSD": 37.406988132241445
     },
     "DitHyRMQiSDhn5cnKMJV2CDDt6sVct96YrECiM49pump": {
       "symbol": "House",
       "amount": 63211.73315807105,
       "avgCostUSD": 0.0009465089549270477,
-      "lastPriceUSD": 0.00030392623418873204,
-      "valueUSD": 19.21170401527554
+      "lastPriceUSD": 0.0003017110926585533,
+      "valueUSD": 19.07168107996252
     },
     "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS": {
       "symbol": "ZEC",
