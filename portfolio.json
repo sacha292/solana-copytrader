@@ -1,9 +1,9 @@
 {
   "startingCashUSD": 1000,
-  "cashUSD": 0.005585260440355502,
-  "holdingsUSD": 690.5349156800388,
-  "totalValueUSD": 690.5405009404792,
-  "updatedAt": "2026-12-09T13:56:23Z",
+  "cashUSD": 0.004524060956687956,
+  "holdingsUSD": 689.8511588411272,
+  "totalValueUSD": 689.8556829020839,
+  "updatedAt": "2026-12-10T04:50:19Z",
   "positions": {
     "3mCDpJND5YAcnGoAEmD7BLxDr58xtPWDPSdpww3Lpump": {
       "symbol": "meme",
@@ -37,8 +37,8 @@
       "symbol": "House",
       "amount": 63211.73315807105,
       "avgCostUSD": 0.0009465089549270477,
-      "lastPriceUSD": 0.00032369138968246704,
-      "valueUSD": 20.4610937501733
+      "lastPriceUSD": 0.0003128576725198231,
+      "valueUSD": 19.776275711778236
     },
     "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS": {
       "symbol": "ZEC",
@@ -655,9 +655,38 @@
       "avgCostUSD": 2.355649992472039e-05,
       "lastPriceUSD": 2.355649992472039e-05,
       "valueUSD": 0.0006205844933728336
+    },
+    "BBvWFrxW2EDqc13nKzKyti7QfZsTrsGFCB4Dqjmfpump": {
+      "symbol": "TOGI",
+      "amount": 13.630762013654168,
+      "avgCostUSD": 7.785327647893225e-05,
+      "lastPriceUSD": 7.785327647893225e-05,
+      "valueUSD": 0.0010611994836675453
     }
   },
   "tradeLog": [
+    {
+      "timestamp": "2026-12-10T04:49:43Z",
+      "wallet": "Trader1",
+      "action": "BUY",
+      "mint": "BBvWFrxW2EDqc13nKzKyti7QfZsTrsGFCB4Dqjmfpump",
+      "symbol": "TOGI",
+      "amount": 6.456676743309869,
+      "price": 7.785327647893225e-05,
+      "valueUSD": 0.0005026734396319951,
+      "signature": "88TqmijTuUq3zYTkJWyF8j9wfMVFfoT5rovkMQaqyWC8CqePnRktBgMWsHa3kTCVpGzEBjUE6Yeny3muuMhUJ2s"
+    },
+    {
+      "timestamp": "2026-12-10T04:49:42Z",
+      "wallet": "Trader1",
+      "action": "BUY",
+      "mint": "BBvWFrxW2EDqc13nKzKyti7QfZsTrsGFCB4Dqjmfpump",
+      "symbol": "TOGI",
+      "amount": 7.1740852703443,
+      "price": 7.785327647893225e-05,
+      "valueUSD": 0.0005585260440355502,
+      "signature": "2c23ZEzbGKgwvjD3aaiDTR15hZEVPSnunLQ3U6PGb45vxZZATsfSvZjHNjp51uSQPwAtFC31CPuWm68tbEbcN2ks"
+    },
     {
       "timestamp": "2026-12-07T04:34:12Z",
       "wallet": "Trader1",
