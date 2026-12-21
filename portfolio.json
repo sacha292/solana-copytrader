@@ -1,9 +1,9 @@
 {
   "startingCashUSD": 1000,
   "cashUSD": 0.004524060956687956,
-  "holdingsUSD": 683.3202305277305,
-  "totalValueUSD": 683.3247545886871,
-  "updatedAt": "2026-12-21T07:12:07Z",
+  "holdingsUSD": 682.6595618855238,
+  "totalValueUSD": 682.6640859464804,
+  "updatedAt": "2026-12-21T16:53:52Z",
   "positions": {
     "3mCDpJND5YAcnGoAEmD7BLxDr58xtPWDPSdpww3Lpump": {
       "symbol": "meme",
@@ -37,8 +37,8 @@
       "symbol": "House",
       "amount": 63211.73315807105,
       "avgCostUSD": 0.0009465089549270477,
-      "lastPriceUSD": 0.000271285315821476,
-      "valueUSD": 17.14841499341017
+      "lastPriceUSD": 0.0002608336384318609,
+      "valueUSD": 16.487746351203576
     },
     "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS": {
       "symbol": "ZEC",
